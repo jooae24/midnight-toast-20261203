@@ -7,7 +7,7 @@ import { join } from "node:path";
 
 const LIMIT = 600;
 const ENTRY =
-  "Midnight Honey-Butter Crunch Toast. 1 thick slice white bread, 1 tbsp salted butter, 1 tbsp honey, 1 tsp cinnamon sugar, 1 pinch flaky salt. Toast the bread until deep golden and crisp at the edges. Spread the butter on thick while it is still hot so it melts into every crumb. Drizzle the honey in slow ribbons, dust with cinnamon sugar, finish with the salt. Eat standing at the counter, warm, sticky, crackling — sweet, salty, buttery, gone in four bites.";
+  "Midnight Honey-Butter Crunch Toast. 1 thick slice white bread, 1 tbsp salted butter, 1 tbsp honey, 1 tsp cinnamon sugar, 1 pinch flaky salt. Toast the bread until deep golden and crisp at the edges — tap it and it should sound hollow. Slather the butter on thick while it is still hot so it melts into every crumb. Drizzle the honey in slow ribbons so it pools in the crumb, dust with cinnamon sugar, finish with the salt. Eat standing at the counter, warm, sticky, crackling — sweet, salty, buttery, gone in four bites, honey on your thumb.";
 
 const chars = [...ENTRY].length;
 if (ENTRY.trim().length === 0) throw new Error("entry is empty");
